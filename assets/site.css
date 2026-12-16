@@ -187,3 +187,14 @@ h3{line-height:1.02}
 .nav a[aria-current='page']{color:var(--accent)}
 @media(max-width:380px){.arcade-section h1{font-size:40px}.arcade-copy h2{font-size:32px}}
 
+/* Decorative outlines sit behind the section content. */
+#games,#studio,.arcade-section{
+ background-image:url("hexagon-outlines.svg");
+ background-repeat:no-repeat;
+ background-position:right 18px top 12px;
+ background-size:clamp(132px,22vw,286px) auto;
+}
+#studio{background-position:left -28px bottom 8px}
+@media(max-width:740px){
+ #games,#studio,.arcade-section{background-position:right -16px top 8px}
+}
