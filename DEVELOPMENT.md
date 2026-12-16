@@ -6,6 +6,6 @@ The NeverSleep Games site is a static site with no build step. The homepage is `
 
 The main navigation opens the Arcade as a separate page. MATCH NONE is the first entry. Its screenshot loads from Postimg, with `assets/arcade/match-none.webp` as a local fallback. Its Play Now button opens the Unity Play game page in a new tab.
 
-The Arcade uses a responsive card grid with uncropped screenshots in matching 4:3 frames. Card rows align the screenshots and buttons across each row where CSS subgrid is supported. MARBLE MAYHEM has its own Play Now button linking to Unity Play.
+The Arcade uses a responsive card grid with uncropped screenshots in matching 4:3 frames. Card rows align the screenshots and buttons across each row where CSS subgrid is supported. MARBLE MAYHEM and DIVERNAUTS also have hosted screenshots and their own Play Now buttons linking to Unity Play.
 
 To add another game, follow the card structure inside `.arcade-list` and give its heading a unique ID for `aria-labelledby`. Add the Play Now link below the screenshot when the game URL is available. Preview with a static server and check navigation between pages, the screenshot and the play link at desktop and mobile widths.
