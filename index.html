@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#101112">
 <title>NeverSleep Games — Independent Game Studio</title>
-<meta name="description" content="NeverSleep Games is an independent UK game studio. Explore The Bee Hive, our solo-developed 3D platforming adventure for Nintendo Switch, and selected commercial development credits.">
+<meta name="description" content="NeverSleep Games is an independent UK game studio. Explore The Bee Hive, our solo-developed 3D platforming adventure for Nintendo Switch, free browser games in the Arcade, and selected commercial development credits.">
 <meta property="og:title" content="NeverSleep Games — Independent Game Studio">
 <meta property="og:description" content="Original worlds. Independent development. Discover The Bee Hive and selected commercial development credits.">
 <meta property="og:type" content="website">
@@ -201,6 +201,14 @@ h3{line-height:1.02}
  .video-note{gap:8px}
 }
 
+.arcade-list{display:grid;gap:28px}
+.arcade-game{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,440px);gap:clamp(24px,5vw,70px);align-items:center;padding:clamp(22px,4vw,48px);background:var(--panel);border:1px solid var(--line)}
+.arcade-copy h3{margin:12px 0 18px}
+.arcade-copy p{max-width:430px}
+.arcade-media img{height:auto;border:1px solid var(--line)}
+.arcade-media .actions{margin-top:16px}
+@media(max-width:740px){.arcade-game{grid-template-columns:minmax(0,1fr)}.arcade-media{width:100%;max-width:440px}}
+
 </style>
 </head>
 <body>
@@ -211,7 +219,7 @@ h3{line-height:1.02}
 <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 42 42" fill="none"><path d="M2 7h38v28H2z" stroke="currentColor" stroke-width="1.5"/><path d="M8 29V13h4l11 16V13M27 13h7l-5 8h5l-7 8" stroke="currentColor" stroke-width="2.8" stroke-linejoin="bevel"/><path d="M2 3h12M28 39h12" stroke="currentColor" stroke-width="1.5"/></svg></span>
 <span class="wordmark" aria-hidden="true">NEVERSLEEP<small>G A M E S</small></span></a>
 <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">Menu ☰</button>
-<nav class="nav" id="navigation" aria-label="Main navigation"><a href="#games">Our game</a><a href="#credits">Development credits</a><a href="#studio">The team</a><a class="nav-cta" href="#contact">Contact ↗</a></nav>
+<nav class="nav" id="navigation" aria-label="Main navigation"><a href="#games">Our game</a><a href="#arcade">Arcade</a><a href="#credits">Development credits</a><a href="#studio">The team</a><a class="nav-cta" href="#contact">Contact ↗</a></nav>
 </div></header>
 <main id="main">
 <section class="hero" id="top" aria-labelledby="hero-title">
@@ -242,6 +250,22 @@ h3{line-height:1.02}
 <button class="shot" type="button" disabled data-caption="The Bee Hive — exploration"><span class="placeholder"><strong>03</strong><small>Exploration gameplay</small></span>
 <img data-src="https://res.cloudinary.com/xu0gfmuh/image/upload/v1796269198/skywalker2.jpg" alt="The Bee Hive exploration screenshot" loading="lazy" hidden><span class="shot-caption">03 / Exploration <b aria-hidden="true">↗</b></span></button>
 </div><div class="actions"><a class="textlink" href="https://www.nintendo.com/en-gb/Games/Nintendo-Switch-download-software/The-Bee-Hive-2963444.html" target="_blank" rel="noopener noreferrer">View on Nintendo eShop ↗</a></div>
+</div></section>
+<section class="section rule" id="arcade" aria-labelledby="arcade-title"><div class="wrap">
+<div class="section-top"><h2 id="arcade-title">Arcade</h2><p>Free games from NeverSleep Games, playable in your browser.</p></div>
+<div class="arcade-list">
+<article class="arcade-game" aria-labelledby="match-none-title">
+<div class="arcade-copy">
+<div class="eyebrow">Browser game · Puzzle</div>
+<h3 id="match-none-title">Match None</h3>
+<p>Swap tiles without making a match. Keep the board stable, build your streak and see how long you can survive.</p>
+</div>
+<div class="arcade-media">
+<img src="assets/arcade/match-none.webp" width="922" height="1066" loading="lazy" alt="Match None tutorial showing a neon tile grid and two highlighted tiles to swap.">
+<div class="actions"><a class="button primary" href="https://play.unity.com/en/games/144c0bc7-90f5-4033-b04e-35a1e6831541/match-none" target="_blank" rel="noopener noreferrer" aria-label="Play Match None on Unity Play (opens in a new tab)">Play now <span class="arrow" aria-hidden="true">↗</span></a></div>
+</div>
+</article>
+</div>
 </div></section>
 <section class="section credits rule" id="credits" aria-labelledby="credits-title"><div class="wrap">
 <div class="section-top"><div><div class="kicker">02 / Selected commercial work</div><h2 id="credits-title">Beyond our <span class="accent">own worlds.</span></h2></div><p>Selected commercial projects featuring contributions by L.A. Collins, spanning console development, gameplay design and multiplayer VR.</p></div>
