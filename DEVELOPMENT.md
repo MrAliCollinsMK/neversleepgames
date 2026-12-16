@@ -1,9 +1,9 @@
 # Development
 
-The NeverSleep Games site is served from `index.html`. Its styles and scripts are inline and it has no build step.
+The NeverSleep Games site is a static site with no build step. The homepage is `index.html` and the Arcade is `arcade.html`. Both pages use `assets/site.css` and `assets/site.js` for shared styles, branding and navigation. Homepage galleries and trailer behaviour remain in `index.html`.
 
 ## Arcade
 
-The `arcade` branch adds an Arcade section between The Bee Hive and Development Credits, with a link in the main navigation. MATCH NONE is the first entry. Its screenshot lives at `assets/arcade/match-none.webp`, and its Play Now button opens the Unity Play game page in a new tab.
+The main navigation opens the Arcade as a separate page. MATCH NONE is the first entry. Its screenshot loads from Postimg, with `assets/arcade/match-none.webp` as a local fallback. Its Play Now button opens the Unity Play game page in a new tab.
 
-To add another published game, follow the existing card structure inside `.arcade-list` and give its heading a unique ID for `aria-labelledby`. Preview with a static server and check the navigation, screenshot and play link at desktop and mobile widths.
+To add another published game, follow the card structure inside `.arcade-list` and give its heading a unique ID for `aria-labelledby`. Preview with a static server and check navigation between pages, the screenshot and the play link at desktop and mobile widths.
