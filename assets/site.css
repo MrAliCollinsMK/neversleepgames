@@ -173,9 +173,12 @@ h3{line-height:1.02}
  .video-note{gap:8px}
 }
 
-.arcade-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:28px}
+.arcade-list{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
 .arcade-game{display:grid;align-content:start;gap:24px;padding:clamp(18px,3vw,32px);background:var(--panel);border:1px solid var(--line)}
-@supports(grid-template-rows:subgrid){.arcade-game{grid-row:span 2;grid-template-rows:subgrid}}
+@media(min-width:741px){
+ .arcade-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+ @supports(grid-template-rows:subgrid){.arcade-game{grid-row:span 2;grid-template-rows:subgrid}}
+}
 .arcade-section h1{font-size:clamp(52px,7vw,96px);color:var(--accent)}
 .arcade-copy h2{font-size:clamp(40px,5vw,68px);margin:12px 0 18px;color:var(--accent)}
 .arcade-copy p{max-width:52ch}
